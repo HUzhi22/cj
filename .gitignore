@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 运行产物：图表已同步到 docs/，不再重复提交
+data/output/charts/
+data/output/缺考人次统计.xlsx
+
+# 本地真实数据（含姓名学号，禁止入库）
+data/raw/
+*.local.xlsx
